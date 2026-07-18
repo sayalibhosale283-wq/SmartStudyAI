@@ -1,0 +1,37 @@
+{
+  "name": "Smart Study Generator Agent",
+  "version": "1.0.0",
+  "description": "AI-powered Smart Study Generator Agent that creates personalized study material, summaries, flashcards, quizzes and study plans for students.",
+  "problemStatement": "Problem Statement No.13 - Smart Study Generator Agent",
+  "author": "Vaishnavi",
+
+  "features": [
+    "Learning Resource Fusion",
+    "AI Based Summarization",
+    "Flashcard Generation",
+    "Concept Map Creation",
+    "Multimodal Input Support",
+    "Personalized Study Plan",
+    "Predictive Exam Topic Alerts",
+    "Learning Progress Dashboard"
+  ],
+
+  "technologyStack": [
+    "IBM Langflow",
+    "IBM Orchestrate",
+    "IBM Granite Models",
+    "HTML5",
+    "CSS3",
+    "JavaScript"
+  ],
+
+  "files": [
+    "index.html",
+    "style.css",
+    "script.js",
+    "ProblemStatement13.pdf",
+    "SmartStudyGeneratorPresentation.pptx"
+  ],
+
+  "projectType": "AI Learning Assistant Prototype"
+}

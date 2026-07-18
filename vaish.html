@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Study Generator AI</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <nav>
+        <h2>📚 SmartStudy AI</h2>
+
+        <ul>
+            <li>Home</li>
+            <li>Features</li>
+            <li>Dashboard</li>
+        </ul>
+    </nav>
+</header>
+
+
+<section class="hero">
+
+    <div>
+        <h1>
+            Smart Study Generator Agent
+        </h1>
+
+        <p>
+            AI-powered learning assistant that converts your notes,
+            PDFs and resources into smart summaries, flashcards,
+            quizzes and personalized study plans.
+        </p>
+
+        <button onclick="generateStudy()">
+            Generate Study Material
+        </button>
+
+    </div>
+
+</section>
+
+
+<section class="container">
+
+<h2>AI Features</h2>
+
+
+<div class="cards">
+
+<div class="card">
+<h3>📖 Resource Fusion</h3>
+<p>
+Combine notes, textbooks, research papers and online resources.
+</p>
+</div>
+
+
+<div class="card">
+<h3>🤖 AI Summaries</h3>
+<p>
+Generate short notes, important points and revision material.
+</p>
+</div>
+
+
+<div class="card">
+<h3>🎤 Multimodal Input</h3>
+<p>
+Upload PDFs, images or ask questions using voice.
+</p>
+</div>
+
+
+<div class="card">
+<h3>🎯 Smart Recommendations</h3>
+<p>
+AI predicts important exam topics and creates study plans.
+</p>
+</div>
+
+</div>
+
+</section>
+
+
+
+<section class="container upload">
+
+<h2>Upload Learning Material</h2>
+
+
+<div class="upload-box">
+
+<input type="file" id="file">
+
+<p>
+Upload notes, textbook pages or PDFs
+</p>
+
+
+<button onclick="uploadFile()">
+Upload
+</button>
+
+</div>
+
+
+<div id="result"></div>
+
+
+</section>
+
+
+
+<section class="container">
+
+<h2>Learning Dashboard</h2>
+
+
+<div class="dashboard">
+
+
+<div class="box">
+<h1>78%</h1>
+<p>Course Completed</p>
+</div>
+
+
+<div class="box">
+<h1>15</h1>
+<p>Flashcards Generated</p>
+</div>
+
+
+<div class="box">
+<h1>90%</h1>
+<p>Quiz Score</p>
+</div>
+
+
+<div class="box">
+<h1>5</h1>
+<p>Weak Topics</p>
+</div>
+
+
+</div>
+
+
+</section>
+
+
+
+<footer>
+
+<p>
+Smart Study Generator Agent | IBM Langflow + IBM Models
+</p>
+
+</footer>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>

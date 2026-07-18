@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Smart Study AI</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h2>📚 Smart Study AI</h2>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Features</a>
+        <a href="#">Subjects</a>
+        <a href="#">Contact</a>
+    </nav>
+
+    <button id="themeBtn">🌙</button>
+</header>
+
+<section class="hero">
+    <div class="hero-text">
+        <h1>Learn Smarter with AI</h1>
+
+        <p>
+            Your personal AI study assistant for notes,
+            quizzes, explanations and exam preparation.
+        </p>
+
+        <button onclick="scrollToSection()">
+            Get Started
+        </button>
+    </div>
+
+    <div class="hero-image">
+        🤖
+    </div>
+</section>
+
+<section id="features">
+
+<h2>AI Features</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>📖 Smart Notes</h3>
+<p>Create summarized notes instantly.</p>
+</div>
+
+<div class="card">
+<h3>📝 AI Quiz</h3>
+<p>Generate quizzes from any topic.</p>
+</div>
+
+<div class="card">
+<h3>💡 Doubt Solver</h3>
+<p>Ask questions and receive explanations.</p>
+</div>
+
+<div class="card">
+<h3>📊 Progress Tracker</h3>
+<p>Monitor your learning journey.</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="subjects">
+
+<h2>Popular Subjects</h2>
+
+<div class="subject-grid">
+
+<div>Mathematics</div>
+<div>Science</div>
+<div>Programming</div>
+<div>English</div>
+<div>History</div>
+<div>AI & ML</div>
+
+</div>
+
+</section>
+
+<section class="chat">
+
+<h2>Smart Study AI Demo</h2>
+
+<div class="chatbox">
+
+<div id="messages">
+<div class="bot">
+Hello! Ask me a study question.
+</div>
+</div>
+
+<div class="input-area">
+
+<input
+type="text"
+id="userInput"
+placeholder="Ask your question..."
+>
+
+<button onclick="sendMessage()">Send</button>
+
+</div>
+
+</div>
+
+</section>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
